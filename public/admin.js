@@ -94,10 +94,15 @@ $('#add-user').onclick=()=>openGeneric('Ajouter un gestionnaire',[['name','Nom']
 $$('aside nav button').forEach(b=>b.onclick=()=>{$$('aside nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');$$('.admin-tab').forEach(x=>x.hidden=true);$('#'+b.dataset.tab).hidden=false;$('#page-title').textContent=b.textContent});
 const adminMenu=$('#admin-menu-toggle');
 if(adminMenu){
+  const backdrop=$('#admin-menu-backdrop');
   adminMenu.onclick=()=>{
     const open=$('aside').classList.toggle('open');
     adminMenu.setAttribute('aria-expanded',String(open));
+    if(backdrop) backdrop.classList.toggle('open',open);
   };
-  $$('aside nav button').forEach(b=>b.addEventListener('click',()=>{$('aside').classList.remove('open');adminMenu.setAttribute('aria-expanded','false')}));
+  const closeMenu=()=>{$('aside').classList.remove('open');adminMenu.setAttribute('aria-expanded','false');if(backdrop) backdrop.classList.remove('open')};
+  if(backdrop) backdrop.addEventListener('click',closeMenu);
+  $$('aside nav button').forEach(b=>b.addEventListener('click',closeMenu));
+  $('#logout').addEventListener('click',closeMenu);
 }
 checkAuth();

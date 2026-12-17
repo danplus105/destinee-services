@@ -4,6 +4,7 @@
 <div id="login" class="login-screen"><form id="login-form"><img src="/logo.jpg" alt=""><h1>Administration</h1><p>DESTINEE SERVICES</p><label>E-mail<input type="email" name="email" required></label><label>Mot de passe<input type="password" name="password" required></label><button class="btn primary">Se connecter</button><div id="login-error"></div></form></div>
 <div id="admin-app" hidden>
   <button class="admin-menu-toggle" id="admin-menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <button class="admin-menu-backdrop" id="admin-menu-backdrop" aria-label="Fermer le menu" tabindex="-1"></button>
   <aside><img src="/logo.jpg" alt=""><strong>DESTINÉE<br>SERVICES</strong><nav><button data-tab="dashboard" class="active">Tableau de bord</button><button data-tab="settings">Identité & textes</button><button data-tab="appointments">Rendez-vous</button><button data-tab="prospects">Prospects</button><button data-tab="orders">Commandes & paiements</button><button data-tab="contents">Services & contenus</button><button data-tab="users">Gestionnaires</button></nav><button id="logout">Déconnexion</button></aside>
   <main>
     <header><div><small>ESPACE GESTION</small><h1 id="page-title">Tableau de bord</h1></div><div id="admin-user"></div></header>
