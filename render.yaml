@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: destinee-services
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DB_PATH
+        value: /var/data/db.json
+    disk:
+      name: destinee-data
+      mountPath: /var/data
+      sizeGB: 1

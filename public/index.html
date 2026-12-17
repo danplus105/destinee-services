@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="DESTINEE SERVICES - Construction, immobilier, suivi de chantiers et espaces verts au Gabon.">
+  <title>DESTINEE SERVICES | Construire votre destinée</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#accueil"><img src="/logo.jpg" alt="DESTINEE SERVICES"><span>DESTINEE <strong>SERVICES</strong></span></a>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+    <nav>
+      <a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#services">Services & tarifs</a>
+      <a href="#realisations">Réalisations</a><a href="#actualites">Actualités</a><a href="#documents">Documents</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow">Construction & Immobilier • Gabon</div>
+        <h1 id="hero-title">Construisons l'avenir.<br><em id="hero-accent">Bâtissons vos ambitions.</em></h1>
+        <p id="hero-text">Votre partenaire pour la construction, la gestion de chantiers, les fournitures BTP et l'aménagement d'espaces verts.</p>
+        <div class="actions">
+          <a class="btn primary" href="#demande">Demander un service</a>
+          <a class="btn ghost" href="https://wa.me/24177582076" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats"><div><strong>6</strong><span>Expertises métiers</span></div><div><strong>100%</strong><span>Accompagnement</span></div><div><strong>LBV</strong><span>Libreville & environs</span></div></section>
+
+    <section class="section" id="apropos">
+      <div class="split">
+        <div>
+          <span class="kicker">Notre vocation</span>
+          <h2 id="mission-text">Faire de chaque Gabonais propriétaire d'au moins une maison.</h2>
+          <p id="about-text">DESTINEE SERVICES accompagne particuliers, investisseurs et entreprises dans la réalisation de projets immobiliers solides, maîtrisés et adaptés aux réalités locales.</p>
+          <ul class="check"><li>Conseil et accompagnement personnalisé</li><li>Suivi rigoureux des travaux</li><li>Réseau de professionnels et de fournisseurs</li></ul>
+        </div>
+        <div class="mission-card"><img src="/logo.jpg" alt="Logo DESTINEE SERVICES"><blockquote id="quote-text">« Bâtir sa Destinée »</blockquote><p id="quote-description">Une vision de l'immobilier comme moteur d'autonomie, de patrimoine et de développement au Gabon.</p></div>
+      </div>
+    </section>
+
+    <section class="section tinted" id="services">
+      <div class="section-head"><div><span class="kicker">Nos expertises</span><h2>Services & tarifs</h2></div><p>Des solutions adaptées à chaque étape de votre projet.</p></div>
+      <div class="cards" id="services-list"></div>
+      <div class="tariffs">
+        <div><h3>Devis & frais de déplacement</h3><p><strong>À partir de 150 000 FCFA</strong><br>Montant établi selon la nature du projet et la distance.</p></div>
+        <div><h3>Formations professionnelles</h3><p><strong>Sur programme</strong><br>Modules BTP, gestion de chantier et techniques pratiques sur devis.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="realisations">
+      <div class="section-head"><div><span class="kicker">Portfolio</span><h2>Nos réalisations</h2></div><p>Quelques exemples de projets accompagnés.</p></div>
+      <div class="projects" id="projects-list"></div>
+    </section>
+
+    <section class="section tinted" id="actualites">
+      <div class="section-head"><div><span class="kicker">Le journal</span><h2>Actualités & conseils</h2></div></div>
+      <div class="articles" id="articles-list"></div>
+    </section>
+
+    <section class="section" id="documents">
+      <div class="section-head"><div><span class="kicker">Ressources</span><h2>Documents à télécharger</h2></div></div>
+      <div class="documents" id="documents-list"></div>
+    </section>
+
+    <section class="section tinted" id="paiements">
+      <div class="section-head"><div><span class="kicker">Paiements</span><h2>Payer un devis ou des frais</h2></div><p>Flux prêt à être connecté à un prestataire de paiement (mobile money / carte).</p></div>
+      <form id="payment-form" class="payment-form">
+        <div class="field"><label>Référence / prestation</label><input name="item" value="Devis ou frais de déplacement" required></div>
+        <div class="field"><label>Montant (FCFA)</label><input name="amount" type="number" min="1" value="150000" required></div>
+        <button class="btn primary" type="submit">Initier le paiement</button>
+        <p class="form-status"></p>
+      </form>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-copy"><span class="kicker light">Parlons de votre projet</span><h2>Une équipe à votre écoute.</h2><p>Décrivez-nous votre besoin. Nous vous recontactons pour cadrer la prochaine étape.</p>
+        <div class="contact-items"><a href="tel:+24177582076">077 58 20 76</a><a href="tel:+24166448537">066 44 85 37</a><a href="mailto:nammarcelin@gmail.com">nammarcelin@gmail.com</a><span>ABC mall charbonnage LBV, Libreville</span></div>
+      </div>
+      <div class="forms" id="demande">
+        <form id="request-form">
+          <h3>Demande de service</h3>
+          <div class="field"><label>Nom complet</label><input name="name" required></div>
+          <div class="field-row"><div class="field"><label>Téléphone</label><input name="phone" required></div><div class="field"><label>Type de demande</label><select name="type"><option>Demande de devis</option><option>Prise de rendez-vous</option><option>Commande</option><option>Formation</option></select></div></div>
+          <div class="field"><label>Votre projet</label><textarea name="subject" rows="3" required></textarea></div>
+          <button class="btn primary" type="submit">Envoyer ma demande</button><p class="form-status"></p>
+        </form>
+        <form id="appointment-form">
+          <h3>Prendre rendez-vous</h3>
+          <div class="field-row"><div class="field"><label>Nom</label><input name="name" required></div><div class="field"><label>Téléphone</label><input name="phone" required></div></div>
+          <div class="field-row"><div class="field"><label>Service</label><input name="service" required></div><div class="field"><label>Date</label><input name="date" type="date" required></div></div>
+          <div class="field-row"><div class="field"><label>Heure</label><input name="time" type="time" required></div><div class="field"><label>Notes</label><input name="notes"></div></div>
+          <button class="btn primary" type="submit">Réserver</button><p class="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div><img src="/logo.jpg" alt=""><strong>DESTINEE SERVICES</strong><p>Construction & Immobilier — Libreville, Gabon</p></div><p>© 2026 DESTINEE SERVICES. Tous droits réservés.</p></footer>
+  <a class="whatsapp" href="https://wa.me/24177582076" target="_blank" aria-label="WhatsApp">WA</a>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+{
+  "settings": {
+    "businessName": "DESTINEE SERVICES",
+    "phone1": "077 58 20 76",
+    "phone2": "066 44 85 37",
+    "email": "nammarcelin@gmail.com",
+    "address": "ABC mall charbonnage LBV, Libreville, Gabon",
+    "tagline": "Construire votre destinée",
+    "heroTitle": "Construisons l'avenir.",
+    "heroAccent": "Bâtissons vos ambitions.",
+    "heroText": "Votre partenaire pour la construction, la gestion de chantiers, les fournitures BTP et l'aménagement d'espaces verts.",
+    "mission": "Faire de chaque Gabonais propriétaire d'au moins une maison.",
+    "aboutText": "DESTINEE SERVICES accompagne particuliers, investisseurs et entreprises dans la réalisation de projets immobiliers solides, maîtrisés et adaptés aux réalités locales.",
+    "quote": "Bâtir sa Destinée",
+    "quoteText": "Une vision de l'immobilier comme moteur d'autonomie, de patrimoine et de développement au Gabon.",
+    "travelFee": "À partir de 150 000 FCFA",
+    "trainingFee": "Sur programme",
+    "domainNotes": "Construction et Immobilier"
+  },
+  "services": [
+    {
+      "id": "s1",
+      "title": "Construction bâtiment",
+      "description": "Études, construction neuve et suivi technique de vos projets résidentiels.",
+      "price": "Sur devis",
+      "category": "BTP"
+    },
+    {
+      "id": "s2",
+      "title": "Gestion de chantiers",
+      "description": "Pilotage, coordination des équipes, contrôles qualité et reporting.",
+      "price": "Sur devis",
+      "category": "BTP"
+    },
+    {
+      "id": "s3",
+      "title": "Prestations BTP",
+      "description": "Maçonnerie, rénovation, finition, plomberie et petits travaux.",
+      "price": "Sur devis",
+      "category": "BTP"
+    },
+    {
+      "id": "s4",
+      "title": "Fourniture & livraison",
+      "description": "Approvisionnement en matériaux et livraison sur site.",
+      "price": "Selon quantité",
+      "category": "Logistique"
+    },
+    {
+      "id": "s5",
+      "title": "Aménagement d'espaces verts",
+      "description": "Conception, plantation, entretien et aménagement paysager.",
+      "price": "Sur devis",
+      "category": "Paysage"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a1",
+      "name": "Jean Moubamba",
+      "phone": "074 12 34 56",
+      "service": "Construction bâtiment",
+      "date": "2026-12-22",
+      "time": "09:30",
+      "status": "Confirmé",
+      "notes": "Projet de maison familiale"
+    },
+    {
+      "id": "a2",
+      "name": "Sylvie Obame",
+      "phone": "066 98 76 54",
+      "service": "Aménagement d'espaces verts",
+      "date": "2026-12-24",
+      "time": "14:00",
+      "status": "En attente",
+      "notes": "Aménagement de jardin"
+    }
+  ],
+  "leads": [
+    {
+      "id": "l1",
+      "name": "Patrick Ndong",
+      "phone": "077 11 22 33",
+      "type": "Demande de devis",
+      "subject": "Construction villa",
+      "status": "Nouveau",
+      "createdAt": "2026-12-15"
+    }
+  ],
+  "orders": [
+    {
+      "id": "o1",
+      "customer": "Aline Nguema",
+      "item": "Devis + frais de déplacement",
+      "amount": 150000,
+      "status": "En attente",
+      "createdAt": "2026-12-14"
+    }
+  ],
+  "articles": [
+    {
+      "id": "p1",
+      "title": "Construire durablement au Gabon",
+      "excerpt": "Les bonnes pratiques pour réussir un projet immobilier adapté au climat local.",
+      "date": "2026-12-10",
+      "category": "Conseils"
+    },
+    {
+      "id": "p2",
+      "title": "Préparer son terrain avant travaux",
+      "excerpt": "Urbanisme, accès, études préalables : les points à vérifier avant de lancer le chantier.",
+      "date": "2026-12-05",
+      "category": "Conseils"
+    }
+  ],
+  "projects": [
+    {
+      "id": "r1",
+      "title": "Villa contemporaine",
+      "category": "Construction",
+      "description": "Suivi complet d'un projet résidentiel à Libreville.",
+      "image": ""
+    },
+    {
+      "id": "r2",
+      "title": "Aménagement paysager",
+      "category": "Espaces verts",
+      "description": "Conception et plantation d'un jardin privé.",
+      "image": ""
+    }
+  ],
+  "documents": [
+    {
+      "id": "d1",
+      "title": "Guide de préparation d'un projet immobilier",
+      "type": "Livre / Guide",
+      "url": "#"
+    },
+    {
+      "id": "d2",
+      "title": "Catalogue des prestations",
+      "type": "Catalogue",
+      "url": "#"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "Gestionnaire 1",
+      "email": "gestionnaire1@destineeservices.ga",
+      "role": "Administrateur",
+      "passwordHash": "$2b$12$Sx5GfrId73tFsBPaJ/MSe.U7CQh8Q2buxpA9xT4WLxGTwC79VOLv2"
+    },
+    {
+      "id": "u2",
+      "name": "Gestionnaire 2",
+      "email": "gestionnaire2@destineeservices.ga",
+      "role": "Administrateur",
+      "password": "AdminDestinee2!"
+    }
+  ]
+}
