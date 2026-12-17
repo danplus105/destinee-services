@@ -166,4 +166,18 @@ app.get('/admin', (req, res) => {
   if (!req.session.admin) return res.redirect('/admin/login');
   res.sendFile(path.join(__dirname, 'public', 'admin.html'));
 });
+const publicPages = {
+  '/apropos': 'apropos.html',
+  '/services': 'services.html',
+  '/realisations': 'realisations.html',
+  '/actualites': 'actualites.html',
+  '/documents': 'documents.html',
+  '/contact': 'contact.html',
+  '/demande': 'demande.html',
+  '/rendez-vous': 'rendez-vous.html',
+  '/paiement': 'paiement.html'
+};
+for (const [route, file] of Object.entries(publicPages)) {
+  app.get(route, (req, res) => res.sendFile(path.join(__dirname, 'public', file)));
+}
 app.listen(PORT, () => console.log(`DESTINEE SERVICES disponible sur http://localhost:${PORT}`));
