@@ -28,6 +28,10 @@ app.use(session({
 }));
 app.use(express.static(path.join(__dirname, 'public')));
 
+app.get('/healthz', (req, res) => {
+  res.status(200).json({ status: 'ok', service: 'destinee-services' });
+});
+
 const requireAdmin = (req, res, next) => req.session.admin ? next() : res.status(401).json({ error: 'Authentification requise' });
 const id = (prefix) => prefix + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 
