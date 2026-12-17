@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Connexion | Administration DESTINEE SERVICES</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body class="login-page">
+  <main class="login-layout">
+    <section class="login-brand" aria-hidden="true">
+      <img src="/logo.jpg" alt="">
+      <strong>DESTINEE SERVICES</strong>
+      <p>Construction & Immobilier</p>
+    </section>
+    <section class="login-card-wrap">
+      <form id="login-form" class="login-card">
+        <div class="login-heading">
+          <span>Espace sécurisé</span>
+          <h1>Connexion administrateur</h1>
+          <p>Accédez à votre tableau de bord de gestion.</p>
+        </div>
+        <label>Adresse e-mail
+          <input type="email" name="email" autocomplete="username" required>
+        </label>
+        <label>Mot de passe
+          <input type="password" name="password" autocomplete="current-password" required>
+        </label>
+        <button class="btn primary" type="submit">Se connecter</button>
+        <div id="login-error" role="alert"></div>
+        <a class="back-link" href="/">← Retour au site public</a>
+      </form>
+    </section>
+  </main>
+  <script src="/admin-login.js"></script>
+</body>
+</html>

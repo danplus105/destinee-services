@@ -158,5 +158,12 @@ app.put('/api/admin/leads/:id', requireAdmin, (req, res) => {
   db.leads[i] = { ...db.leads[i], ...req.body }; writeDb(db); res.json(db.leads[i]);
 });
 
-app.get('/admin', (req, res) => res.sendFile(path.join(__dirname, 'public', 'admin.html')));
+app.get('/admin/login', (req, res) => {
+  if (req.session.admin) return res.redirect('/admin');
+  res.sendFile(path.join(__dirname, 'public', 'admin-login.html'));
+});
+app.get('/admin', (req, res) => {
+  if (!req.session.admin) return res.redirect('/admin/login');
+  res.sendFile(path.join(__dirname, 'public', 'admin.html'));
+});
 app.listen(PORT, () => console.log(`DESTINEE SERVICES disponible sur http://localhost:${PORT}`));

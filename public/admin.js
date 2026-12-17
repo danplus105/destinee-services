@@ -3,10 +3,9 @@ const $=(s,c=document)=>c.querySelector(s);
 const $$=(s,c=document)=>[...c.querySelectorAll(s)];
 
 async function api(url,opt={}){const r=await fetch(url,opt);if(!r.ok)throw new Error(await r.text());return r.status===204?null:r.json()}
-async function checkAuth(){try{const r=await api('/api/auth/me');if(r.user){showApp(r.user);await loadData()}else $('#login').hidden=false}catch(e){$('#login').hidden=false}}
-function showApp(user){$('#login').hidden=true;$('#admin-app').hidden=false;$('#admin-user').textContent=user.name}
+async function checkAuth(){try{const r=await api('/api/auth/me');if(r.user){showApp(r.user);await loadData()}else window.location.replace('/admin/login')}catch(e){window.location.replace('/admin/login')}}
+function showApp(user){$('#admin-app').hidden=false;$('#admin-user').textContent=user.name}
 
-$('#login-form').addEventListener('submit',async e=>{e.preventDefault();try{const r=await api('/api/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(e.target)))});showApp(r.user);await loadData()}catch(e){$('#login-error').textContent='Identifiants incorrects.'}});
 $('#logout').onclick=async()=>{await api('/api/auth/logout',{method:'POST'});location.reload()};
 
 async function loadData(){db=await api('/api/admin/data');render()}
