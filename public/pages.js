@@ -10,6 +10,21 @@ async function loadPublicContent() {
     const response = await fetch('/api/content');
     if (!response.ok) return;
     const data = await response.json();
+    const s = data.settings || {};
+    document.querySelectorAll('[data-business-name]').forEach(el => el.textContent = s.businessName || 'DESTINEE SERVICES');
+    const footer = document.querySelector('footer');
+    if (footer) {
+      const points=(s.whyChooseUs||'').split(';').filter(Boolean);
+      footer.className='site-footer';
+      footer.innerHTML=`<div class="footer-trust"><span class="kicker">Pourquoi nous choisir</span><h2>${s.trustTitle||'Votre projet mérite un partenaire fiable'}</h2><p>${s.trustText||''}</p><div class="trust-points">${points.map(p=>`<span>✓ ${p}</span>`).join('')}</div></div>
+        <div class="footer-grid">
+          <section><h3>${s.businessName||'DESTINEE SERVICES'}</h3><p>${s.address||''}</p><p>${s.openingHours||''}</p></section>
+          <section><h3>Nous contacter</h3><a href="tel:+241${(s.phone1||'').replace(/\\D/g,'')}">${s.phone1||''}</a><a href="tel:+241${(s.phone2||'').replace(/\\D/g,'')}">${s.phone2||''}</a><a href="mailto:${s.email||''}">${s.email||''}</a></section>
+          <section><h3>Accès rapides</h3><a href="/services">Services & tarifs</a><a href="/realisations">Nos réalisations</a><a href="/demande">Demande de devis</a><a href="/rendez-vous">Prise de rendez-vous</a></section>
+          <section><h3>Suivez-nous</h3><div class="social-links">${[['Facebook',s.facebook],['Instagram',s.instagram],['LinkedIn',s.linkedin],['YouTube',s.youtube]].filter(([,u])=>u).map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join('')||'<span>Réseaux à compléter</span>'}</div></section>
+        </div>
+        <div class="footer-bottom"><span>© ${new Date().getFullYear()} ${s.businessName||'DESTINEE SERVICES'}</span><span>${s.legalMentions||''}</span></div>`;
+    }
     const services = document.querySelector('[data-services]');
     if (services) services.innerHTML = data.services.map(s => `<article class="card"><h3>${s.title}</h3><p class="muted">${s.description}</p><div class="price">${s.price}</div></article>`).join('');
     const projects = document.querySelector('[data-projects]');

@@ -38,6 +38,8 @@ function renderOrders(){
 
 const settingsLabels={
   businessName:'Nom de l’entreprise',phone1:'Téléphone / WhatsApp 1',phone2:'Téléphone / WhatsApp 2',email:'E-mail',address:'Adresse',
+  openingHours:'Horaires d’ouverture',coverage:'Zone d’intervention',whatsapp:'Numéro WhatsApp (indicatif international sans +)',facebook:'Facebook (URL)',instagram:'Instagram (URL)',linkedin:'LinkedIn (URL)',youtube:'YouTube (URL)',
+  trustTitle:'Titre de confiance',trustText:'Texte de confiance',whyChooseUs:'Points de confiance (séparés par des point-virgules)',legalMentions:'Mentions / informations légales',
   tagline:'Slogan',heroTitle:'Titre principal',heroAccent:'Titre accentué',heroText:'Texte d’accueil',mission:'Mission affichée',
   aboutText:'Texte À propos',quote:'Citation',quoteText:'Description de la citation',travelFee:'Tarif frais de déplacement',
   trainingFee:'Tarif formations',domainNotes:'Notes domaine / hébergement'
